@@ -193,7 +193,9 @@ function more fine-grained and test only one concept.
 
 ``````{solution}
 This is again a **pure function** but uses strings.  Use a similar strategy
-to the above.
+to the above.  The third test (`"AAAAA"` with `"AAA"` expecting `0`) checks
+an important specification edge case: the function counts whole
+whitespace-separated words rather than arbitrary substrings.
 
 `````{tabs}
    ````{group-tab} Python

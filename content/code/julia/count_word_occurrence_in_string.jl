@@ -7,6 +7,7 @@ and `word` is "one", then this function returns 2
 """
 function count_word_occurrence_in_string(text::String, word::String)
 
-    return count(word, text)
+    words = split(text)
+    return count(w -> w == word, words)
 
 end
